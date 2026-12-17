@@ -26,6 +26,20 @@
   ],
   "news": [
     {
+      "date": "Dec 2026",
+      "text": "UBTree, our work on parallel tree drafting for speculative decoding, was accepted to ICLR 2027.",
+      "links": [
+        {
+          "label": "Project ↗",
+          "url": "https://www.inclusion-ai.org/ubtree/"
+        },
+        {
+          "label": "Paper ↗",
+          "url": "https://www.inclusion-ai.org/ubtree/UBTree.pdf"
+        }
+      ]
+    },
+    {
       "date": "Sep 2026",
       "text": "UBTree, our work on parallel tree drafting for speculative decoding, is available.",
       "links": [
@@ -73,7 +87,7 @@
         "Q. Song",
         "J. Li"
       ],
-      "venue": "Under review at ICLR 2027",
+      "venue": "ICLR 2027",
       "links": [
         {
           "label": "Paper",
