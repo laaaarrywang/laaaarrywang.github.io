@@ -36,6 +36,10 @@
         {
           "label": "Paper ↗",
           "url": "https://www.inclusion-ai.org/ubtree/UBTree.pdf"
+        },
+        {
+          "label": "HuggingFace ↗",
+          "url": "https://huggingface.co/collections/inclusionAI/ubtree"
         }
       ]
     },
