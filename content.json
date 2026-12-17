@@ -27,7 +27,7 @@
   "news": [
     {
       "date": "Dec 2026",
-      "text": "UBTree, our work on parallel tree drafting for speculative decoding, was accepted to ICLR 2027.",
+      "text": "UBTree is accepted to ICLR 2027!",
       "links": [
         {
           "label": "Project ↗",
